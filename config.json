@@ -23,5 +23,15 @@
 
 
   "memories": [
+    {"file": "assets/memories/1.jpg", "title": "友谊万岁", "message": "谢谢你一直在我身边。愿我们友谊长存，圣诞快乐！", "decorationType": "heart", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/2.jpg", "title": "谢谢你在", "message": "开心的、难过的时刻，都有你的陪伴。这份情谊，我都记在心里。圣诞快乐！", "decorationType": "bow", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/3.jpg", "title": "同框的我们", "message": "和你同框的每一刻都值得收藏。圣诞快乐，我的朋友！", "decorationType": "gift", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/4.jpg", "title": "最甜的女孩", "message": "圣诞快乐！祝你新的一年吃好喝好睡好，好运拦都拦不住。", "decorationType": "bell", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/5.jpg", "title": "冬天的暖意", "message": "天冷的时候想起你，世界都跟着暖了。圣诞快乐，我亲爱的朋友。", "decorationType": "heart", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/6.jpg", "title": "闪闪发光的你", "message": "你是走到哪里都会发光的女孩，愿世界一直温柔待你。圣诞快乐！", "decorationType": "bow", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/7.jpg", "title": "年年有今日", "message": "每年圣诞都想和你一起过。友谊长存，快乐加倍！", "decorationType": "gift", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/8.jpg", "title": "人生大女主", "message": "愿你新一年暴富暴美，做自己人生的大女主。圣诞快乐！", "decorationType": "bell", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/9.jpg", "title": "永远挺你", "message": "你是我最信任的朋友。无论发生什么，我永远挺你。圣诞快乐！", "decorationType": "heart", "createdAt": "2026年12月24日" },
+    { "file": "assets/memories/10.jpg", "title": "2027 也要一起", "message": "这个圣诞一起过，下个圣诞还要一起。愿友谊地久天长！", "decorationType": "bow", "createdAt": "2026年12月24日" }
   ]
 }
