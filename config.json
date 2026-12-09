@@ -1,23 +1,26 @@
 {
   "her": "",
-  "sub": "Merry Christmas, my love",
+  "sub": "Merry Christmas, my dear friend",
   "treeColor": "green",
   "theme": "aurora",
 
-  "letterTo": "To my love",
-  "letter": "这一年，我们把很多普通的日子过成了想反复回看的片段。\n\n第一次一起看雪，你把冰凉的手塞进我口袋；\n夏天海边的风很大，你笑得比落日还亮。\n\n这棵树上的每一张照片，都是我想留住的一秒。\n\nMerry Christmas, my love.",
-  "letterSign": "— yours, always",
+  "letterTo": "致我最亲爱的朋友",
+  "letter": "这一年，我们把很多普通的日子过成了想反复回看的片段。\n\n谢谢你一直在我身边，陪我笑过，也陪我走过难熬的时刻。\n\n这棵树上的每一张照片，都是我想留给你的回忆。\n\n愿你新的一年平安顺遂，万事胜意。\n\nMerry Christmas, my dear friend.",
+  "letterSign": "— 你的朋友",
 
   "giftLetterTitle": "For You",
-  "giftLetterTo": "To my love",
-  "giftLetterBody": "圣诞快乐 ✦\n\n这棵树下的每一颗星光，都是我想对你说的悄悄话。\n拆开这封信的时候，就把今天当作我们共同的节日。\n\nMerry Christmas, my dear.",
-  "giftLetterSign": "— yours, always",
+  "giftLetterTo": "致我的朋友",
+  "giftLetterBody": "圣诞快乐 ✦\n\n这棵树下的每一颗星光，都是我想对你说的祝福。\n愿你被这个世界温柔以待，想要的都拥有，失去的都释怀。\n\nMerry Christmas, my dear friend.",
+  "giftLetterSign": "— 你的朋友",
 
   "tracks": [
     { "title": "Winter Light", "src": "assets/music/winter-light.mp3" },
     { "title": "Snowfall", "src": "assets/music/snowfall.mp3" },
-    { "title": "Christmas Waltz", "src": "assets/music/christmas-waltz.mp3" }
-  ],
+    { "title": "Christmas Waltz", "src": "assets/music/christmas-waltz.mp3" },
+    { "title": "圣诞", "src": "assets/music/Christmas.mp3" },
+  { "title": "我的新歌", "src": "assets/music/我的新歌.mp3" }
+],
+
 
   "memories": [
   ]
